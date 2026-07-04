@@ -1,0 +1,31 @@
+.footer-container{
+    background:#F8FAFC;
+    border:1px solid #E2E8F0;
+}
+
+.footer-btn{
+    border:none;
+    background:transparent;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+
+    color:#64748B;
+    transition:.25s;
+}
+
+.footer-btn i{
+    font-size:20px;
+}
+
+.footer-btn span{
+    font-size:13px;
+    font-weight:500;
+}
+
+.footer-btn:hover,
+.footer-btn.active{
+    color:#F97316;
+}

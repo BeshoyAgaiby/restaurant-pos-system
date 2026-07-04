@@ -1,0 +1,87 @@
+{
+  "navbar": {
+    "title": "Restaurant Management",
+    "subtitle": "Restaurant POS",
+    "search": "Search for a product...",
+    "role": "System Manager"
+  },
+  "footer": {
+  "orders": "Orders",
+  "categories": "Categories",
+  "products": "Products",
+  "pos": "Point of Sale"
+},
+"category": {
+  "title": "Categories",
+  "allProducts": "All Products",
+  "deleteTitle": "Delete Category",
+  "deleteMessage": "Are you sure you want to delete"
+},
+
+"product": {
+  "title": "Products",
+  "deleteTitle": "Delete Product",
+  "deleteMessage": "Are you sure you want to delete",
+  "deleteSuccess": "Product deleted successfully",
+  "currency": "EGP"
+},
+"cart": {
+  "clear": "Clear All",
+  "currentOrder": "Current Order",
+  "empty": "Cart is empty",
+  "total": "Total",
+  "printInvoice": "Print Invoice",
+  "placeOrder": "Place Order",
+  "orderSuccess": "Order placed successfully",
+  "currency": "EGP"
+},
+"confirm": {
+  "cancel": "Cancel",
+  "delete": "Delete"
+},
+"orders": {
+  "title": "Orders",
+  "invoiceNumber": "Invoice No.",
+  "total": "Total",
+  "productsCount": "Products",
+  "date": "Date",
+  "view": "View",
+  "currency": "EGP"
+},
+"orderDetails": {
+  "invoice": "Invoice No.",
+  "quantity": "Quantity",
+  "total": "Total",
+  "currency": "EGP"
+},"productForm": {
+  "addTitle": "Add Product",
+  "editTitle": "Edit Product",
+  "name": "Product Name",
+  "price": "Price",
+  "category": "Category",
+  "image": "Product Image",
+  "chooseCategory": "Choose Category",
+  "save": "Save Product",
+  "update": "Update Product"
+},
+
+"categoryForm": {
+  "addTitle": "Add Category",
+  "editTitle": "Edit Category",
+  "name": "Category Name",
+  "image": "Category Image",
+  "save": "Save Category",
+  "update": "Save Changes"
+},
+
+"validation": {
+  "nameMin": "Name must be at least 3 characters",
+  "productNameRequired": "Product name is required",
+  "categoryNameRequired": "Category name is required",
+  "priceRequired": "Price is required",
+  "invalidPrice": "Invalid price",
+  "chooseCategory": "Choose a category",
+  "imageRequired": "Image is required",
+  "categoryImageRequired": "Category image is required"
+}
+}

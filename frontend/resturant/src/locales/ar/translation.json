@@ -1,0 +1,87 @@
+{
+  "navbar": {
+    "title": "نظام إدارة المطعم",
+    "subtitle": "نظام نقاط البيع",
+    "search": "ابحث عن منتج...",
+    "role": "مدير النظام"
+  },
+  "footer": {
+    "orders": "الفواتير",
+    "categories": "التصنيفات",
+    "products": "المنتجات",
+    "pos": "نقطة البيع"
+  },
+  "category": {
+  "title": "التصنيفات",
+  "allProducts": "كل المنتجات",
+  "deleteTitle": "حذف التصنيف",
+  "deleteMessage": "هل أنت متأكد من حذف"
+},
+"product": {
+  "title": "المنتجات",
+  "deleteTitle": "حذف المنتج",
+  "deleteMessage": "هل أنت متأكد من حذف",
+  "deleteSuccess": "تم حذف المنتج بنجاح",
+  "currency": "ج.م"
+},
+"cart": {
+  "clear": "حذف الكل",
+  "currentOrder": "الطلب الحالي",
+  "empty": "السلة فارغة",
+  "total": "الإجمالي",
+  "printInvoice": "طباعة الفاتورة",
+  "placeOrder": "تسجيل الطلب",
+  "orderSuccess": "تم تسجيل الطلب بنجاح",
+  "currency": "ج.م"
+},
+"confirm": {
+  "cancel": "إلغاء",
+  "delete": "حذف"
+},
+"orders": {
+  "title": "الفواتير",
+  "invoiceNumber": "رقم الفاتورة",
+  "total": "الإجمالي",
+  "productsCount": "عدد المنتجات",
+  "date": "التاريخ",
+  "view": "عرض الطلب",
+  "currency": "ج.م"
+},
+"orderDetails": {
+  "invoice": "فاتورة رقم",
+  "quantity": "الكمية",
+  "total": "الإجمالي",
+  "currency": "ج.م"
+},
+"productForm": {
+  "addTitle": "إضافة منتج",
+  "editTitle": "تعديل منتج",
+  "name": "اسم المنتج",
+  "price": "السعر",
+  "category": "التصنيف",
+  "image": "صورة المنتج",
+  "chooseCategory": "اختر التصنيف",
+  "save": "حفظ المنتج",
+  "update": "تعديل المنتج"
+},
+
+"categoryForm": {
+  "addTitle": "إضافة تصنيف",
+  "editTitle": "تعديل تصنيف",
+  "name": "اسم التصنيف",
+  "image": "صورة التصنيف",
+  "save": "حفظ التصنيف",
+  "update": "حفظ التعديل"
+},
+
+"validation": {
+  "nameMin": "الاسم يجب ألا يقل عن 3 أحرف",
+  "productNameRequired": "اسم المنتج مطلوب",
+  "categoryNameRequired": "اسم التصنيف مطلوب",
+  "priceRequired": "السعر مطلوب",
+  "invalidPrice": "السعر غير صحيح",
+  "chooseCategory": "اختر التصنيف",
+  "imageRequired": "الصورة مطلوبة",
+  "categoryImageRequired": "صورة التصنيف مطلوبة"
+}
+}

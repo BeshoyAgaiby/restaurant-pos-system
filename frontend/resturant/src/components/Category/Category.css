@@ -1,0 +1,107 @@
+.category-card{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    user-select: none;
+}
+
+.category-card:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+.category-img{
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.category-name{
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.category-card.active{
+    background: var(--color-orange);
+}
+
+.category-card.active .category-name{
+    color: white;
+}
+/* delete button */
+
+
+.delete-category-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+
+  width: 28px;
+  height: 28px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #fff;
+  color: #dc3545;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  opacity: 0;
+  transition: 0.3s;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.category-card:hover .delete-category-btn {
+  opacity: 1;
+}
+
+.delete-category-btn:hover {
+  background: #dc3545;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.edit-category-btn {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+
+  width: 28px;
+  height: 28px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #fff;
+  color: #f59e0b;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  opacity: 0;
+  transition: .3s;
+}
+
+.category-card:hover .edit-category-btn {
+  opacity: 1;
+}
+
+.edit-category-btn:hover {
+  background: #f59e0b;
+  color: #fff;
+}

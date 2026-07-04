@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Colors */
+  --color-orange: #ff6b00;
+  --color-orange-hover: #e65c00;
+
+  --color-bg: #f5f7fa;
+  --card-color: #ffffff;
+  --color-nav: #111827;
+  --text-main: #111827;
+  --text-secondary: #6b7280;
+
+  /* Border & Shadow */
+  --border-main: 1px solid #e5e7eb;
+  --shadow-main: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-main: 16px;
+  --radius-lg: 20px;
+}
+
+.color-nav {
+  background: var(--color-nav);
+  color: #fff;
+}
+
+body {
+  font-family: "Cairo", sans-serif;
+  background: var(--color-bg);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+h1 {
+  font-size: 32px;
+}
+h2 {
+  font-size: 24px;
+}
+h3 {
+  font-size: 20px;
+}
+h4 {
+  font-size: 18px;
+}
+
+p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+/* Helpers */
+
+.bg-main {
+  background: var(--color-bg);
+}
+
+.bg-orange {
+  background: var(--color-orange);
+}
+
+.price {
+  color: var(--color-orange);
+  font-weight: 700;
+}
+
+.text-muted {
+  color: var(--text-secondary) !important;
+}
+
+.card-main {
+  background: var(--card-color);
+  border: var(--border-main);
+  border-radius: var(--radius-main);
+  box-shadow: var(--shadow-main);
+}
+
+.btn-orange {
+  background: var(--color-orange);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  transition: 0.25s;
+}
+
+.btn-orange:hover {
+  background: var(--color-orange-hover);
+  color: #fff;
+}
